@@ -1,0 +1,4 @@
+wheat-powdery-mildew
+wheat-septoria
+wheat-stemrust
+wheat-yellowrust
